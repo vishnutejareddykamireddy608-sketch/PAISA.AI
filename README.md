@@ -172,14 +172,14 @@ The application requires a Sarvam API key configured securely on the backend.
 Example environment configuration:
 
 ```env
-SARVAM_API_KEY=your_sarvam_api_key
+SARVAM_API_KEY=key
 SARVAM_API_BASE_URL=https://api.sarvam.ai
 SARVAM_STT_PATH=/speech-to-text
 SARVAM_LLM_PATH=/v2/chat/completions
 SARVAM_TTS_PATH=/text-to-speech
 ```
 
-**Important:** Never commit your actual API key or `.env` file to GitHub. Use your hosting platform's secret manager or environment variables.
+
 
 ---
 
