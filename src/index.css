@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Liberty Mint & Forest Green Design System */
+  --color-liberty-canvas: #eaf4ec;
+  --color-liberty-soft: #d3ead8;
+  --color-liberty-note: #cfe0c8;
+  --color-liberty-surface: #f7fbf8;
+  --color-liberty-ink: #0f3a20;
+  --color-liberty-deep: #123d22;
+  --color-liberty-primary: #1f6b3a;
+  --color-liberty-mid: #2f8a4c;
+  --color-liberty-muted: #3d6a4b;
+  --color-liberty-border: #c5dccb;
+}
+
+@layer base {
+  html {
+    background-color: #eaf4ec;
+    color: #0f3a20;
+    font-family: var(--font-sans);
+    color-scheme: light;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1f6b3a;
+    outline-offset: 2px;
+  }
+
+  /* Clean slim scrollbars suited to Liberty pale mint */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(15, 58, 32, 0.22);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(15, 58, 32, 0.36);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp single-elevation card surface in Liberty palette */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(15, 58, 32, 0.11);
+  box-shadow: 0 1px 2px rgba(15, 58, 32, 0.04), 0 8px 24px rgba(15, 58, 32, 0.035);
+}
+
+.glass-subtle {
+  background: rgba(211, 234, 216, 0.5);
+  border: 1px solid rgba(15, 58, 32, 0.1);
+}
+
+/* Custom range slider for What-If Simulator */
+input[type="range"].paisa-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(15, 58, 32, 0.16);
+  cursor: pointer;
+}
+
+input[type="range"].paisa-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #1f6b3a;
+  border: 2px solid #eaf4ec;
+  box-shadow: 0 0 0 3px rgba(31, 107, 58, 0.18);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].paisa-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  background: #2f8a4c;
+}
+
+input[type="range"].paisa-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #1f6b3a;
+  border: 2px solid #eaf4ec;
+  box-shadow: 0 0 0 3px rgba(31, 107, 58, 0.18);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

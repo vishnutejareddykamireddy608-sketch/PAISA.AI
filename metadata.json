@@ -1,0 +1,6 @@
+{
+  "name": "PAISA.AI",
+  "description": "Spend Smarter. Save Better. Intelligent personal finance management built for Indian students and young professionals.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
