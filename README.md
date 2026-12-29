@@ -157,9 +157,9 @@ PAISA.AI/
 | Saaras v4 integration | Working |
 | Sarvam 105B integration | Working |
 | AI function calling | Implemented |
-| Bulbul v4 Flash | Pending integration |
-| Authentication | Pending |
-| Persistent financial database | Pending |
+| Bulbul v4 Flash  
+| Authentication 
+| Persistent financial database 
 
 **Note:** Financial tools currently use a fail-closed approach because authentication and persistent database infrastructure have not yet been provisioned. Real user-specific financial data is not available until these components are connected.
 
